@@ -14,6 +14,7 @@ here are my releases
 9. [RGB, by Zephyrlabs](https://zephyrlabs.github.io/Watchfaces/RGB/)
 10. [OmegaTime, by jlukanc1](https://zephyrlabs.github.io/Watchfaces/OmegaTime/)
 11. [Fancy, by jlukanc1](https://zephyrlabs.github.io/Watchfaces/Fancy/)
+12. [Papier, by Norulab](./Papier/)
 
 ### Themed InfiniTime:
 1. [Android 12 theme, by Zephyrlabs](https://zephyrlabs.github.io/Watchfaces/Droid12/)
